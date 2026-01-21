@@ -1,0 +1,9 @@
+/data/*
+/out/*
+*.sqlite
+*.sqlite3
+*.db
+.env
+__pycache__/
+.venv/
+.DS_Store
